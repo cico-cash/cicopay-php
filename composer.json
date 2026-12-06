@@ -1,6 +1,6 @@
 {
     "name": "cicocash/cicopay",
-    "description": "CICO *USSD# for PHP servers: ask a customer to pay, read the status, verify webhooks",
+    "description": "CICO Pay for PHP servers: ask a customer to pay, read the status, verify webhooks",
     "type": "library",
     "license": "MIT",
     "require": {
