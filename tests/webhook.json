@@ -1,0 +1,6 @@
+{
+  "secret": "whsec_fixture_not_a_real_secret",
+  "timestamp": "1794399999000",
+  "signature": "sha256=c227a8beb4c4770e743c5c104be58ecef4f04916422c8012d1af487307382569",
+  "body": "{\"id\":\"evt_abcdefghjkmnpqrstuvw\",\"event\":\"payment_request.paid\",\"created_ms\":1794399999000,\"data\":{\"id\":\"k7m2p9x4a8b3c6d5e2f7\",\"status\":\"paid\",\"amount\":\"250.00\",\"currency\":\"ETB\",\"order\":\"1042\",\"note\":\"2 macchiato, 1 cake\",\"items\":[{\"name\":\"Macchiato\",\"quantity\":2,\"unit_amount\":\"60.00\",\"sku\":\"MAC-1\"},{\"name\":\"Cake ሰላም\",\"quantity\":1,\"unit_amount\":\"100.00\"}],\"subtotal\":\"220.00\",\"tax\":\"33.00\",\"shipping\":\"7.00\",\"discount\":\"10.00\",\"metadata\":{\"woo_order_id\":\"881\"},\"customer_reference\":\"cust_55\",\"created_ms\":1794399990000,\"expires_ms\":1794401790000,\"paid_ms\":1794399998000,\"reference\":\"DK12AB99X\",\"fee\":\"2.50\",\"service\":{\"id\":\"ma_telebirr00000000\",\"provider_id\":\"et.telebirr\",\"name\":\"telebirr\"},\"test\":false,\"targeted\":true,\"scope\":\"9f2c9f2c9f2c9f2c9f2c9f2c9f2c9f2c9f2c9f2c9f2c9f2c9f2c9f2c9f2c9f2c\",\"url\":\"https://ussd.cico.cash/k/k7m2p9x4a8b3c6d5e2f7\"}}"
+}

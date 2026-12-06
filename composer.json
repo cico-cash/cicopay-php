@@ -1,0 +1,17 @@
+{
+    "name": "cicocash/cicopay",
+    "description": "CICO *USSD# for PHP servers: ask a customer to pay, read the status, verify webhooks",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": { "Cico\\Ussd\\": "src/" }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
